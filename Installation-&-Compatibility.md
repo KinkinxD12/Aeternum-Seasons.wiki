@@ -3,7 +3,7 @@
 ## Supported Versions
 
 - **Server software:** Paper / Spigot  
-- **Minecraft:** 1.21+ (native 1.21) :contentReference[oaicite:13]{index=13}  
+- **Minecraft:** 1.21+ (native 1.21)
 
 For the best performance and features, **Paper** is recommended.
 
@@ -17,7 +17,7 @@ For the best performance and features, **Paper** is recommended.
 
 ## Installation
 
-1. Download the latest `AeternumSeasons-X.Y.jar` [[text](from:)](https://modrinth.com/plugin/aeternum-seasons)
+1. Download the latest `AeternumSeasons-X.Y.jar` (from:)](https://modrinth.com/plugin/aeternum-seasons)
    - Spigot resource page, or Paper
    - GitHub Releases (recommended).
 
