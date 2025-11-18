@@ -123,7 +123,6 @@ Use:
 
     /season hud FIXED
     /season hud VARIABLE
-    /season hud OFF
 
 **Modes:**
 
