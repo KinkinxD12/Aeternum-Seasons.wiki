@@ -1,6 +1,6 @@
 # Dimensions: Frost & Heat Realms
 
-Aeternum Seasons can add **two extra adventure dimensions** on top of theOverworld:
+Aeternum Seasons can add **two extra adventure dimensions** on top of the Overworld:
 
 - **Frost Realm** – a frozen, low-visibility, winter-focused world.  
 - **Heat / Infernal Realm** – a scorching, hostile, lava-heavy world.
@@ -104,62 +104,135 @@ The Frost Realm is accessed via a portal made of **Glowstone**.
 
 ### Building the Portal Frame
 
-- Build a rectangular frame (similar in shape to a Nether portal) entirely out of:
-  - **Glowstone Blocks**.
+Build a rectangular frame (similar in shape to a Nether portal) entirely out of Glowstone Blocks.
 
 Example layout (from the in-game guide):
 
+```text
 [G] [G] [G] [G]
 [G] [ ] [ ] [G]
 [G] [ ] [ ] [G]
 [G] [ ] [ ] [G]
 [G] [G] [G] [G]
 
-Where `G` = Glowstone Block, and the inside is empty air.
+Where G = Glowstone Block, and the inside is empty air.
 
-### Activation
+Activation
 
-- The activation method is defined in your `lang`/guide and `config.yml` under the Frost portal section.
-- Typically, you **throw or use a snow-related item** around the portal (e.g. a snowball) to ignite it, following what your in-game guide says.
+The activation method is defined in your lang/guide and config.yml under the Frost portal section.
 
-> **Always treat your generated `config.yml` + Season Guide as the source of truth.**
-> If you change the portal settings in the config, the wiki should be updated accordingly.
+Typically, you throw or use a snow-related item around the portal (e.g. a snowball) to ignite it, following what your in-game guide says.
 
----
+Always treat your generated config.yml + Season Guide as the source of truth.
+If you change the portal settings in the config, the wiki should be updated accordingly.
 
-## 🔥 Heat Portal (Infernal Realm)
+🔥 Heat Portal (Infernal Realm)
 
-The Heat / Infernal Realm uses a different portal style, usually based on **Nether Wart Blocks**.
+The Heat / Infernal Realm uses a different portal style, usually based on Nether Wart Blocks.
 
-### Building the Portal Frame
+Building the Portal Frame
 
-- Build a rectangular frame (Nether-portal-like) using:
-  - **Nether Wart Blocks** (or whatever block is configured as the Heat frame).
+Build a rectangular frame (Nether-portal-like) using:
+
+Nether Wart Blocks (or whatever block is configured as the Heat frame).
 
 Again, the shape is similar to a Nether portal: a hollow rectangle at least 4 blocks high.
 
-### Activation
+Activation
 
-- Activation rules are defined under the Heat portal section in `config.yml`.
-- They usually use a **fire-themed item or interaction** (e.g. fire-related item, flint and steel, etc.), depending on your chosen configuration.
+Activation rules are defined under the Heat portal section in config.yml.
+
+They usually use a fire-themed item or interaction (e.g. fire-related item, flint and steel, etc.), depending on your chosen configuration.
 
 If you switch the frame or activation item in your config, make sure your server’s documentation (signs, NPCs, wiki) says so.
 
----
-
-## ⚙️ Configuration: Enabling / Disabling Portals
+⚙️ Configuration: Enabling / Disabling Portals
 
 The main toggles usually live under something like:
 
-```yaml
 features:
   portals:
     frost:
-      enabled: true
-      # other options: world name, frame block, activation item, etc.
-
+      enabled: true   # other options: world name, frame block, activation item, etc.
     heat:
-      enabled: true
-      # other options for the Heat realm
+      enabled: true   # other options for the Heat realm
 
 
+With these you can:
+
+Disable a realm completely (set enabled: false).
+
+Change:
+
+Frame block,
+
+Activation item,
+
+World names,
+
+Or other portal behaviour (depending on your plugin version).
+
+This is ideal if you want seasonal mechanics but don’t want extra worlds
+on more casual or lightweight servers.
+
+🔁 Travel & Return Behaviour
+
+General travel rules (concept):
+
+Players enter the realm through an Overworld portal.
+
+The plugin tries to link the Frost/Heat world position to the source portal:
+
+Re-entering the portal in the dimension usually sends you back near your original Overworld location.
+
+If the Overworld portal is destroyed:
+
+The plugin will fall back to a safe location (for example, the world spawn or another defined fallback).
+
+Exact linking behaviour can change between versions; always test portal flow on your test server before going live.
+
+🧪 Performance & Best Practices
+
+Custom dimensions mean extra worlds, which can impact performance if misused.
+
+Recommendations:
+
+Pre-generate chunks
+Use a world pre-generator for Frost/Heat worlds to avoid heavy on-the-fly generation with many players.
+
+Limit player counts per dimension
+On very busy servers, consider rules/gates so not everyone lives permanently in Frost/Heat.
+
+Watch your timings
+Use tools like spark to make sure:
+
+World generators,
+
+Weather effects,
+
+And any custom structures
+are not overloading the main thread.
+
+Tune portal access
+If dimensions cause too many issues on weaker hardware:
+
+Disable one of the realms,
+
+Or make them “event-only” via admin commands and server lore.
+
+📚 Related Pages
+
+Seasons & Calendar
+
+Seasonal Events
+
+Performance & Best-Practices
+
+Season Guide (Book)
+ (if you add a page for it)
+
+
+Si al pegarlo en GitHub ves que se vuelve a desacomodar, me mandas captura o el pedazo roto y lo ajustamos; pero con estos fences ya no debería mezclarse nada.
+
+¿Le seguimos con la página de **Placeholders (PlaceholderAPI)** para la wiki?
+::contentReference[oaicite:0]{index=0}
