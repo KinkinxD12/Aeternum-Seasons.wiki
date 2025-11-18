@@ -141,12 +141,4 @@ Seasons & Calendar
 Dimensions (Frost / Heat)
 
 Seasonal Events
-
-
 ---
-
-Si quieres, el siguiente puede ser:
-
-- **Performance & Best Practices**,  
-- o una página chiquita de **FAQ & Troubleshooting** con los bugs típicos que ya te reportaron (HUD, portales, idiomas, etc.).
-::contentReference[oaicite:3]{index=3}
