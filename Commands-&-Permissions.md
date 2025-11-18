@@ -18,11 +18,11 @@ Base command for viewing and controlling the Aeternum calendar. :contentReferenc
 
 | Command | Description |
 |--------|-------------|
-| `/season` | Shows the current day, year and season. |
+| `/season` | Main Command. |
 | `/season info` | Displays detailed season info (day, year, total days, etc.). |
 | `/season day <n>` | Sets the current day of the season to `<n>`. |
 | `/season skipday [n]` | Skips one or more days (default is 1). |
-| `/season set <spring|summer|autumn|winter>` | Forces the current season. |
+| `/season set <spring-summer-autumn-winter>` | Forces the current season. |
 | `/season hud <FIXED|VARIABLE|OFF>` | Controls the calendar HUD (BossBar). |
 | `/season reload` | Reloads the plugin configuration and language files. |
 
