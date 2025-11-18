@@ -231,7 +231,3 @@ Performance & Best-Practices
 
 Season Guide (Book)
  (if you add a page for it)
-
-
-Si al pegarlo en GitHub ves que se vuelve a desacomodar, me mandas captura o el pedazo roto y lo ajustamos; pero con estos fences ya no debería mezclarse nada.
-
