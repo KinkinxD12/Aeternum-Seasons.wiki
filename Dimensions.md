@@ -235,5 +235,3 @@ Season Guide (Book)
 
 Si al pegarlo en GitHub ves que se vuelve a desacomodar, me mandas captura o el pedazo roto y lo ajustamos; pero con estos fences ya no debería mezclarse nada.
 
-¿Le seguimos con la página de **Placeholders (PlaceholderAPI)** para la wiki?
-::contentReference[oaicite:0]{index=0}
