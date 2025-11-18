@@ -1,7 +1,7 @@
 # Crops & Farming
 
 Aeternum Seasons makes farming **season-aware**:  
-each season has its own ideal crops and conditions. Planting smartly can make your farms much more efficient. :contentReference[oaicite:0]{index=0}  
+each season has its own ideal crops and conditions. Planting smartly can make your farms much more efficient. 
 
 ---
 
@@ -26,7 +26,7 @@ By default, every season has “featured” crops that grow more naturally:
 
 - **Winter**
   - Frozen soil
-  - Very limited or no growth outdoors (survival and stockpiling matter more) :contentReference[oaicite:4]{index=4}  
+  - Very limited or no growth outdoors (survival and stockpiling matter more) 
 
 > **Note:** Exact behaviour (tick chances, penalties, extra rules) is controlled in the config.  
 > The defaults aim for “vanilla-friendly but meaningful” changes.
