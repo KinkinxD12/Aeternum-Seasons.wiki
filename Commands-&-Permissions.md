@@ -2,9 +2,9 @@
 
 Aeternum Seasons provides a small set of admin and utility commands:
 
-- **`/season`** – calendar & HUD control. :contentReference[oaicite:0]{index=0}  
-- **`/seasonguide`** – gives the in-game guide book. :contentReference[oaicite:1]{index=1}  
-- **`/asevent`** – controls seasonal events. :contentReference[oaicite:2]{index=2}  
+- **`/season`** – calendar & HUD control.  
+- **`/seasonguide`** – gives the in-game guide book. 
+- **`/asevent`** – controls seasonal events.  
 
 All commands and permission nodes are fully configurable in `plugin.yml` / permissions plugin as usual.
 
@@ -12,7 +12,7 @@ All commands and permission nodes are fully configurable in `plugin.yml` / permi
 
 ## 📆 /season
 
-Base command for viewing and controlling the Aeternum calendar. :contentReference[oaicite:3]{index=3}  
+Base command for viewing and controlling the Aeternum calendar.  
 
 ### Subcommands
 
@@ -45,7 +45,7 @@ A common setup:
 
 ## 📖 /seasonguide
 
-Gives the player the **Season Guide** book, auto-translated to their language (if a translation is available). :contentReference[oaicite:4]{index=4}  
+Gives the player the **Season Guide** book, auto-translated to their language (if a translation is available).  
 
 | Command | Description |
 |--------|-------------|
@@ -66,7 +66,7 @@ Recommended:
 
 ## 🌩️ /asevent
 
-Admin tool to control **Seasonal Events** (Blood Moon, Tornadoes, Festivals, etc.). :contentReference[oaicite:5]{index=5}  
+Admin tool to control **Seasonal Events** (Blood Moon, Tornadoes, Festivals, etc.).
 
 ### Subcommands
 
