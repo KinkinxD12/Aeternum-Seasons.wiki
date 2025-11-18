@@ -17,7 +17,7 @@ For the best performance and features, **Paper** is recommended.
 
 ## Installation
 
-1. Download the latest `AeternumSeasons-X.Y.jar` (from:)](https://modrinth.com/plugin/aeternum-seasons)
+1. Download the latest `AeternumSeasons-X.Y.jar` https://modrinth.com/plugin/aeternum-seasons
    - Spigot resource page, or Paper
    - GitHub Releases (recommended).
 
