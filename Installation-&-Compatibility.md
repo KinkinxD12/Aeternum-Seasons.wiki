@@ -11,16 +11,14 @@ For the best performance and features, **Paper** is recommended.
 
 ## Requirements
 
-- Java 17+ (the same required by your 1.21 server).
-- A permissions plugin (LuckPerms, etc.) to control access to commands.
 - (Optional) **PlaceholderAPI** – to use Aeternum’s placeholders in scoreboards, holograms and menus.
 
 ---
 
 ## Installation
 
-1. Download the latest `AeternumSeasons-X.Y.jar` from:
-   - Spigot resource page, or
+1. Download the latest `AeternumSeasons-X.Y.jar` [[text](from:)](https://modrinth.com/plugin/aeternum-seasons)
+   - Spigot resource page, or Paper
    - GitHub Releases (recommended).
 
 2. Drop the `.jar` file into the `plugins/` folder of your server.
