@@ -114,7 +114,7 @@ Example layout (from the in-game guide):
 [G] [ ] [ ] [G]
 [G] [ ] [ ] [G]
 [G] [G] [G] [G]
-```text
+```
 
 Where G = Glowstone Block, and the inside is empty air.
 
