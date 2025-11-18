@@ -134,11 +134,10 @@ If you edited translations, make sure your YAML is valid (no syntax errors).
 
 🔗 Related Pages
 
-Commands & Permissions
+* Commands & Permissions
 
-Seasons & Calendar
+* Seasons & Calendar
 
-Dimensions (Frost / Heat)
+* Dimensions (Frost / Heat)
 
-Seasonal Events
----
+* Seasonal Events
