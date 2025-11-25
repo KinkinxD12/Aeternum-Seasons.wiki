@@ -19,7 +19,7 @@ Base command for viewing and controlling the Aeternum calendar.
 | Command | Description |
 |--------|-------------|
 | `/season` | Main Command. |
-| `/season biomes <on | off | restore>` | Controls biome painting: **off** disables biome painting, **on** enables it again, and **restore** restores the original biomes from backup. |
+| `/season biomes <on -off- restore>`|  Controls biome painting: **off** disables biome painting, **on** enables it again, and **restore** restores the original biomes from backup.  |
 | `/season info` | Displays detailed season info (day, year, total days, etc.). |
 | `/season day <n>` | Sets the current day of the season to `<n>`. |
 | `/season skipday [n]` | Skips one or more days (default is 1). |
