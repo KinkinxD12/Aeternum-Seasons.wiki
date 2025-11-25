@@ -19,13 +19,18 @@ the placeholders are simply **not registered**.
 
 Current list of placeholders:
 
-| Placeholder | Description |
-|------------|-------------|
-| `%aeternum_day%` | Current day in the Aeternum calendar. |
-| `%aeternum_year%` | Current Aeternum year. |
-| `%aeternum_season%` | Current season name, using the plugin’s translations (Spring, Summer, etc.). |
-| `%aeternum_realm%` | Friendly name of the current realm/world (Frozen World, Infernal World, Overworld…). |
-| `%aeternum_world_name%` | Technical Minecraft world name (e.g. `world`, `world_nether`, `aeternum_frost`). :contentReference[oaicite:1]{index=1}  
+| Placeholder                         | Description                                                                                 |
+|-------------------------------------|---------------------------------------------------------------------------------------------|
+| `%aeternum_day%`                    | Current day in the Aeternum calendar.                                                       |
+| `%aeternum_year%`                   | Current Aeternum year.                                                                      |
+| `%aeternum_season%`                 | Current season name, using the plugin’s translations (Spring, Summer, etc.).               |
+| `%aeternum_realm%`                  | Friendly name of the current realm/world (Main world, Frost realm, Heat realm, etc.).      |
+| `%aeternum_world_name%`            | Technical Minecraft world name (e.g. `world`, `world_nether`, `aeternum_frost`).           |
+| `%aeternum_event_active%`          | Name of the currently active seasonal event, translated.                                    |
+| `%aeternum_event_active_days_left%`| Days remaining for the currently active event.                                              |
+| `%aeternum_event_next%`            | Name of the next possible event (queued for tomorrow), translated.                         |
+| `%aeternum_event_next_in%`         | Time until the next event. Currently returns `1d` when an event is queued for tomorrow.    |
+
 
 > The exact text for seasons and realm names is taken from the plugin’s **language files** (`lang/*.yml`),  
 > so they will appear in the **player’s language** when possible.
