@@ -88,6 +88,25 @@ For a hologram plugin (e.g. Holographic Displays, DecentHolograms, etc.):
 &7Day: &f%aeternum_day% &8/ &f28
 &7Realm: &f%aeternum_realm%
 ```
+
+Scoreboard example
+
+For a scoreboard plugin that supports PlaceholderAPI (for example **TAB**):
+
+```yaml
+scoreboard:
+  enabled: true
+  scoreboards:
+    aeternum:
+      title: "&bAeternum Seasons"
+      lines:
+        - "&7Day: &f%aeternum_day%"
+        - "&7Year: &f%aeternum_year%"
+        - "&7Season: &f%aeternum_season%"
+        - "&7Realm: &f%aeternum_realm%"
+        - "&7World: &f%aeternum_world_name%"
+        - "&7Event: &f%aeternum_event_active%"
+
 Place this at your spawn to give players a quick overview of the current season.
 
 Menu / GUI Example
