@@ -19,11 +19,12 @@ Base command for viewing and controlling the Aeternum calendar.
 | Command | Description |
 |--------|-------------|
 | `/season` | Main Command. |
+| `/season biomes <on | off | restore>` | Controls biome painting: **off** disables biome painting, **on** enables it again, and **restore** restores the original biomes from backup. |
 | `/season info` | Displays detailed season info (day, year, total days, etc.). |
 | `/season day <n>` | Sets the current day of the season to `<n>`. |
 | `/season skipday [n]` | Skips one or more days (default is 1). |
 | `/season set <spring-summer-autumn-winter>` | Forces the current season. |
-| `/season hud <FIXED-VARIABLE>` | Controls the calendar HUD (BossBar)Fixed - The BossBar remains fixed at all times VARIABLE - The BossBar only appears for morning, afternoon, and evening   |
+| `/season hud <FIXED | VARIABLE| Off>` | Controls the calendar HUD (BossBar)Fixed - The BossBar remains fixed at all times VARIABLE - The BossBar only appears for morning, afternoon, and evening   |
 | `/season reload` | Reloads the plugin configuration and language files. |
 
 ### Permissions (suggested)
