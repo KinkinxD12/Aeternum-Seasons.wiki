@@ -105,7 +105,7 @@ scoreboard:
         - "&7Season: &f%aeternum_season%"
         - "&7Realm: &f%aeternum_realm%"
         - "&7World: &f%aeternum_world_name%"
-        - "&7Event: &f%aeternum_event_active%"
+        - "&f%aeternum_event_active%"
 ```
 
 Place this at your spawn to give players a quick overview of the current season.
