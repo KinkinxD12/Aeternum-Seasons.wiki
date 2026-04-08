@@ -26,15 +26,26 @@ This page gives a high-level overview of what each file controls.
 
 ## 📅 calendar.yml
 
-Controls the **Aeternum calendar**:
+Controls the **Aeternum calendar channels** and time progression logic across different dimensions:
 
-- Length of **seasons** (days per season).
-- Order of seasons (Spring → Summer → Autumn → Winter).
-- Starting **day/year** for a new world (if configurable in your version).
-- Any advanced calendar options.
+### 🌍 Multi-Channel System
+* **Independent Calendars:** You can now define separate calendar channels (e.g., **OVERWORLD** and **NETHER**) with their own specific rules and linked worlds.
+* **World Linking:** Specific worlds can be assigned to a channel, allowing dimensions like the Nether to have a completely different time flow than the main world.
 
-If you change season lengths here, remember to update the wiki page:  
-👉 `Seasons & Calendar`
+### 🔄 Operation Modes
+* **SEASONS Mode:** Cycles through the four standard seasons based on a fixed number of days.
+* **MONTHS Mode:** Enables a detailed month-based system where each month can have its own name, duration, and associated season.
+
+### 🗓️ Advanced Calendar Features
+* **Custom Season Lengths:** You can set a global duration for all seasons or define specific lengths for each one (e.g., making Winter longer than Summer).
+* **Dynamic Day/Night Cycles:** Each month or channel can have its own unique duration for daylight and night minutes, allowing for shorter days in winter and longer days in summer.
+* **Time Progression Logic:** * **Follow Overworld:** Channels can be set to sync with the Overworld time or run independently.
+    * **Catch-up Mechanism:** The system can "catch up" missed days (up to a configurable limit) if the server was offline.
+    * **Sleep Advancement:** Option to advance the calendar when players sleep.
+
+### 🌑 Dimension-Specific Examples
+* **Overworld:** Typically uses a 12-month Gregorian-style calendar with varying day/night ratios.
+* **Nether:** Can utilize unique "Nether Months" (like Ember, Ash, Slag, and Sulfur) with custom seasonal ties and much harsher time conditions.
 
 ---
 
