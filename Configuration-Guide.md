@@ -153,13 +153,40 @@ Use this file to set the **global language strategy** of your server.
 
 ## 🩸 survival.yml
 
-Controls **survival / difficulty tuning** related to Aeternum:
+Controls the **survival and difficulty tuning** related to the Aeternum environment. This file defines how weather, temperature, and seasons directly affect the player.
 
-- Extra damage or effects from:
-  - Cold, heat or weather.
-  - Certain events (e.g. debuffs during storms).
-- Health, regen or protection modifiers tied to seasons.
-- Any settings that affect how “hard” the survival experience feels.
+### 🌡️ Temperature System
+* **Check Period:** The system validates the player's temperature every 20 ticks (1 second).
+* **Stable Range:** The "safe" body temperature is between **10°C and 32°C**. Outside of this range, negative survival effects begin to apply.
+* **Seasonal Offsets:** Seasons apply global temperature modifiers: from the heat of **Summer (+8°C)** to the extreme cold of **Winter (-14°C)**.
+
+### 🌍 Climate Zones & Biomes
+The world is divided into zones with distinct base temperatures and biome requirements:
+* **Normal (21°C):** Standard biomes with a temperate climate.
+* **Hot (36°C):** Deserts, Badlands, and Savannas. Requires heat protection.
+* **Snowy (-8°C):** Snowy Plains, Taigas, and Groves. Requires at least 3 armor pieces to mitigate damage.
+* **Frozen (-18°C):** Frozen Oceans and Peaks. Requires full armor (4 pieces) to survive.
+
+### 🏠 Shelter & Heat Sources
+* **Roof Detection:** The system scans up to 8 blocks above the player to detect shelter.
+* **Heat Sources:** Campfires, torches, furnaces, and lava emit heat within a 6-block radius.
+* **Portable Heat:** Holding items like torches or lanterns in your hand helps maintain warmth in cold climates.
+
+### 🏜️ Extreme Heat Mechanics (Desert)
+If a player overheats, the following effects are triggered:
+* **Visual Effects:** Hallucinations occur after 2 minutes of exposure, and sandstorms cause blindness.
+* **Debuffs:** Players suffer from Slowness, Hunger, and Nausea.
+* **Damage:** After 5 minutes of exposure, the player takes 1.0 damage every 2 seconds.
+* **Relief:** Drinking water, being splashed, or entering water provides between 2 to 3 minutes of relief.
+* **Equipment:** Leather helmets are disallowed in hot zones; chainmail is recommended for better ventilation.
+
+### ❄️ Extreme Cold Mechanics
+Cold environments impact mobility and health if the player is unprepared:
+* **Shelter:** Staying under a roof stabilizes the temperature to a safer 12°C.
+* **Status Effects:** Players suffer from Slowness and an increased freezing rate (freeze ticks).
+* **Damage:** In frozen zones, players take 1.0 damage every 2 seconds if they are not wearing full armor.
+
+---
 
 Use this to make Aeternum:
 
