@@ -30,6 +30,11 @@ Current list of placeholders:
 | `%aeternum_event_active_days_left%`| Days remaining for the currently active event.                                              |
 | `%aeternum_event_next%`            | Name of the next possible event (queued for tomorrow), translated.                         |
 | `%aeternum_event_next_in%`         | Time until the next event. Currently returns `1d` when an event is queued for tomorrow.    |
+| `%aeternum_temperature%`         | → 20 °C    |
+| `%aeternum_temperature_value%`         | → 20   |
+| `%aeternum_temperature_unit%`         | → °C   |
+| `%aeternum_temperature_celsius%`         | → 20   |
+| `%aeternum_temperature_fahrenheit%`         | → 68   |
 
 
 > The exact text for seasons and realm names is taken from the plugin’s **language files** (`lang/*.yml`),  
