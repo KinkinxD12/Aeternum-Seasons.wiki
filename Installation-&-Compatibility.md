@@ -1,45 +1,28 @@
-# Installation & Compatibility
+# Installation and compatibility
 
-## Supported Versions
+1. Stop the server. Back up the worlds, the previous JAR and the plugin data folder.
+2. Use Java 21 or newer and the Java version required by your specific server build. Place one AeternumSeasons JAR in `plugins/`.
+3. Start the server and check the console. Existing installations receive missing configuration keys. Review `configuration_backups/` after migration.
+4. Check the world folder names in `calendar.yml` and the excluded worlds in `config.yml`. Reconnect and open `/season guide`.
+5. Follow [[Resource Packs]] for proxy installs or a custom pack stack.
 
-- **Server software:** Paper / Spigot  
-- **Minecraft:** 1.21+ (native 1.21)
+## Server platforms
 
-For the best performance and features, **Paper** is recommended.
+The guide and clock have been tested on Spigot 1.21.8, Folia 1.21.11, Paper 26.4 and Purpur 26.3. Use a matching build of each external plugin for your server. The core can start without any of the integrations below.
 
----
+| Optional plugin | Integration |
+| --- | --- |
+| PlaceholderAPI | Internal aeternum expansion. See [[Placeholders]]. |
+| WorldGuard and WorldEdit | Region checks through WorldGuard and the WorldEdit coordinate adapter. WorldEdit alone does not define protection rules. |
+| GriefPrevention | Checks claim build permissions on area tools and protects claims against tornado crop damage and seasonal melting. |
+| GPFlags | Honors NoBlockForm, NoSnowForm and NoIceForm. |
+| Citizens | Excludes NPCs marked with NPC metadata from guide delivery, HUD, temperature and event participant lists. |
+| Geyser-Spigot and floodgate | Detect Bedrock players, simplify special characters and use full biome refreshes when needed. See [[Resource Packs]]. |
 
-## Requirements
+Restart after adding integrations. Check the console for integration errors. A failed land permission lookup skips the affected change.
 
-- (Optional) **PlaceholderAPI** – to use Aeternum’s placeholders in scoreboards, holograms and menus.
+## Version-specific observations
 
----
+GPFlags 5.13.8 worked with GriefPrevention 16.18.5 on Spigot 1.21.8. GPFlags 5.13.9 failed there while loading Adventure. Geyser build 1344 failed during its own startup on Paper 26.4. On Folia 1.21.11 it loaded the mappings and reported a protocol mismatch requiring a compatible translator such as ViaVersion. Check the requirements of your Geyser build before opening the server to Bedrock clients.
 
-## Installation
-
-1. Download the latest `AeternumSeasons-X.Y.jar` https://modrinth.com/plugin/aeternum-seasons
-   - Spigot resource page, or Paper
-   - GitHub Releases (recommended).
-
-2. Drop the `.jar` file into the `plugins/` folder of your server.
-
-3. Start the server once so Aeternum Seasons can generate its config and language files.
-
-4. Stop the server and edit the plugin configuration in `plugins/AeternumSeasons/`:
-   - `config.yml` – main behaviour (calendar, events, performance, etc.).
-   - `lang/*.yml` – translations.
-
-5. Start the server again and use:
-   - `/season` to check that the calendar is working.
-   - `/season hud VARIABLE` or `FIXED` to enable the season HUD.
-   - `/seasonguide` to test the guide book.
-
----
-
-## Updating
-
-1. Backup your `AeternumSeasons` folder and your world.  
-2. Replace the old `.jar` with the new version.  
-3. Start the server.  
-4. Check the console for **config changes** mentioned in the changelog.  
-   - If new options are added, delete or rename the old config so a fresh one is generated, then re-apply your custom values.
+[View this page for the previous plugin line](https://github.com/KinkinxD12/Aeternum-Seasons/wiki/Installation-%26-Compatibility/12d5359154b813a7735f5b5cba80639fe693ae10)

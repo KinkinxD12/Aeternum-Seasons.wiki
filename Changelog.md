@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0-BETA rebuild
+
+- Added automatic Java delivery of Farming 2.0 and bundled Geyser textures and mappings.
+- Added the Season Clock, dynamic guide entries and an optional PlaceholderAPI expansion with legacy aliases.
+- Updated the calendar, custom farming, seasonal events and optional integrations. Review [[Installation & Compatibility]] before upgrading.
+
+## Earlier releases
+
+The entries below describe the previous plugin line.
+
 This page summarizes the main changes between public versions of **Aeternum Seasons**.
 
 For full technical details, you can always check the **Updates** tab on Spigot.
@@ -8,7 +18,7 @@ For full technical details, you can always check the **Updates** tab on Spigot.
 
 ## 1.6 – Extreme optimization (Most stable version)
 
-Focus: **performance and stability**, especially when many players are loading chunks. :contentReference[oaicite:0]{index=0}  
+Focus: **performance and stability**, especially when many players are loading chunks.
 
 **Highlights**
 
@@ -25,7 +35,7 @@ Focus: **performance and stability**, especially when many players are loading c
 
 ## 1.5 – PlaceholderAPI + Portal Toggles
 
-Focus: **integration** and **server control**. :contentReference[oaicite:1]{index=1}  
+Focus: **integration** and **server control**.
 
 **Highlights**
 
@@ -38,7 +48,7 @@ Focus: **integration** and **server control**. :contentReference[oaicite:1]{inde
 
 ## 1.4 – Magic Storm Name Fixes
 
-Focus: **polish** for the Magic Storm event. :contentReference[oaicite:2]{index=2}  
+Focus: **polish** for the Magic Storm event.
 
 **Highlights**
 
@@ -51,7 +61,7 @@ Focus: **polish** for the Magic Storm event. :contentReference[oaicite:2]{index=
 
 ## 1.3 – Chunk performance patch
 
-Focus: **lighter seasonal visuals** without changing how they look. :contentReference[oaicite:3]{index=3}  
+Focus: **lighter seasonal visuals** without changing how they look.
 
 **Highlights**
 
@@ -67,7 +77,7 @@ Focus: **lighter seasonal visuals** without changing how they look. :contentRefe
 
 ## 1.2 – HUD bugfix + 1.21 compatibility
 
-Focus: **stability and compatibility** with newer Minecraft. :contentReference[oaicite:4]{index=4}  
+Focus: **stability and compatibility** with newer Minecraft.
 
 **Highlights**
 
@@ -79,7 +89,7 @@ Focus: **stability and compatibility** with newer Minecraft. :contentReference[o
 
 ## 1.1 – Storms & Tornadoes hotfix + Frost World guide
 
-Focus: **weather events and player clarity**. :contentReference[oaicite:5]{index=5}  
+Focus: **weather events and player clarity**.
 
 **Storms & Tornadoes hotfix**
 

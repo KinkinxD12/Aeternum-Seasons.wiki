@@ -1,119 +1,42 @@
-# Commands & Permissions
+# Commands and permissions
 
-Aeternum Seasons provides a small set of admin and utility commands:
+| Permission | Default | Commands |
+| --- | --- | --- |
+| `aeternum.command.info` | Everyone | `/season`, `/season info [channel]` |
+| `aeternum.hud.mode` | Everyone | `/seasonhud fixed`, `/seasonhud variable`, `/seasonhud off` |
+| `aeternum.command.admin` | Operators | Calendar, farming administration, biome controls, snow inspection and reload |
+| `aeternum.command.seasoncraft` | Operators | `/seasoncraft [on\|off\|reload]` |
+| `aeternum.command.seasonevent` | Operators | `/seasonevent` subcommands |
 
-- **`/season`** – calendar & HUD control.  
-- **`/seasonguide`** – gives the in-game guide book. 
-- **`/asevent`** – controls seasonal events.  
+The public player commands are `/season guide`, `/season guide book` and `/season farming guide`. HUD aliases depend on the selected language. Use tab completion to see available choices.
 
-All commands and permission nodes are fully configurable in `plugin.yml` / permissions plugin as usual.
+## Administration
 
----
+| Command | Purpose |
+| --- | --- |
+| `/season set <period> [channel]` | Select a configured season or period |
+| `/season month <period> [channel]` | Select a configured month |
+| `/season day <number> [channel]` | Change the day within the period |
+| `/season year <number> [channel]` | Change the calendar year |
+| `/season biomes on`, `off`, `restore` | Control seasonal biome changes |
+| `/season biomes backup on` or `off` | Change the biome backup setting |
+| `/season snow inspect` | Inspect targeted snow as a player |
+| `/season reload` | Reload plugin configuration |
+| `/seasoncraft` | Open the recipe toggle menu |
+| `/seasonevent list` | List registered event IDs |
+| `/seasonevent status [channel]` | Show the active event and remaining days |
+| `/seasonevent start <event> [channel] [days]` | Start an event |
+| `/seasonevent stop [channel]` | End an event |
 
-## 📆 /season
+## Farming tools
 
-Base command for viewing and controlling the Aeternum calendar.  
+Use these after `/season farming` with the admin permission.
 
-### Subcommands
+- `stats` and `info <id>` inspect the module and species.
+- `generate` and `spawn <id>` run generation or place a species.
+- `give <player> <id> [amount]` gives a registered item.
+- `stage <x> <y> <z> <stage>` and `mature <x> <y> <z>` change a plant.
 
-| Command | Description |
-|--------|-------------|
-| `/season` | Main Command. |
-| `/season biomes <on -off- restore>`|  Controls biome painting: **off** disables biome painting, **on** enables it again, and **restore** restores the original biomes from backup.  |
-| `/season info` | Displays detailed season info (day, year, total days, etc.). |
-| `/season day <n>` | Sets the current day of the season to `<n>`. |
-| `/season skipday [n]` | Skips one or more days (default is 1). |
-| `/season set <spring-summer-autumn-winter>` | Forces the current season. |
-| `/season hud <FIXED-VARIABLE-Off>` | Controls the calendar HUD (BossBar)Fixed - The BossBar remains fixed at all times VARIABLE - The BossBar only appears for morning, afternoon, and evening   |
-| `/season reload` | Reloads the plugin configuration and language files. |
+Example: `/season farming give Alex banana_smoothie 1`. Use [[Crafting & Season Clock]] for special recipes.
 
-### Permissions (suggested)
-
-/> Ajusta los nodos al gusto en tu perms plugin, estos son ejemplos comunes.
-
-| Permission | Default | Allows |
-|-----------|---------|--------|
-| `aeternum.season.view` | `true` | Use `/season` and `/season info`. |
-| `aeternum.season.hud` | `true` or `op` | Use `/season hud ...` to toggle HUD. |
-| `aeternum.season.admin` | `op` | Use `/season day`, `skipday`, `set`, `reload`. |
-
-A common setup:
-
-- **Players:** `aeternum.season.view`, `aeternum.season.hud`  
-- **Staff/Admins:** `aeternum.season.admin` (and everything else via wildcard).
-
----
-
-## 📖 /seasonguide
-
-Gives the player the **Season Guide** book, auto-translated to their language (if a translation is available).  
-
-| Command | Description |
-|--------|-------------|
-| `/seasonguide` | Gives the Season Guide book. |
-| `/season guide` | (Alternative alias on some versions/configs). |
-
-### Permissions
-
-| Permission | Default | Allows |
-|-----------|---------|--------|
-| `aeternum.guide` | `true` or `op` | Use `/seasonguide` / `/season guide`. |
-
-Recommended:
-
-- Give `aeternum.guide` to **all players** so they can recover their guide if they lose it.
-
----
-
-## 🌩️ /asevent
-
-Admin tool to control **Seasonal Events** (Blood Moon, Tornadoes, Festivals, etc.).
-
-### Subcommands
-
-| Command | Description |
-|--------|-------------|
-| `/asevent info` | Shows info about the current seasonal event (name, season, duration, status). |
-| `/asevent list` | Lists all available events (blood_moon, festival, magic_storm, etc.). |
-| `/asevent start <event>` | Starts a specific event manually. |
-| `/asevent stop` | Stops the active event and clears its effects. |
-
-### Permissions
-
-| Permission | Default | Allows |
-|-----------|---------|--------|
-| `aeternum.event.info` | `op` | Use `/asevent info`. |
-| `aeternum.event.list` | `op` | Use `/asevent list`. |
-| `aeternum.event.start` | `op` | Use `/asevent start <event>`. |
-| `aeternum.event.stop` | `op` | Use `/asevent stop`. |
-| `aeternum.event.admin` | `op` | Shortcut node for all `/asevent` commands. |
-
-Most servers just give `aeternum.event.admin` to moderators/admins.
-
----
-
-## 🧩 Suggested Permission Setup
-
-**Default players:**
-
-- `aeternum.season.view` – see current season/day/year.  
-- `aeternum.season.hud` – toggle their own HUD.  
-- `aeternum.guide` – get the Season Guide again if they lose it.
-
-**Staff / Moderators:**
-
-- `aeternum.season.admin` – manage calendar, reload config.  
-- `aeternum.event.admin` – control events for testing or special occasions.
-
----
-
-## 🧪 Testing Commands
-
-On a test server or local instance:
-
-1. Use `/season set winter` + `/season day 28` to jump to the end of Winter.
-2. Run `/asevent start blood_moon` to see combat changes.
-3. Run `/asevent start magic_storm` to test special mobs.
-4. After testing, `/asevent stop` and `/season reload` if you edited the config.
-
-This helps you balance **events + seasons** for your community before going live.
+[View this page for the previous plugin line](https://github.com/KinkinxD12/Aeternum-Seasons/wiki/Commands-%26-Permissions/12d5359154b813a7735f5b5cba80639fe693ae10)
